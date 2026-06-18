@@ -1,0 +1,38 @@
+tensorflow
+keras
+numpy
+pandas
+opencv-python
+matplotlib
+scikit-learn
+seaborn
+pillow
+grad-cam
+tqdm
+If you used EfficientNet separately:
+
+efficientnet
+
+A more complete version with versions pinned:
+
+tensorflow==2.15.0
+keras==2.15.0
+numpy==1.26.4
+pandas==2.2.2
+opencv-python==4.10.0.84
+matplotlib==3.9.0
+scikit-learn==1.5.0
+seaborn==0.13.2
+pillow==10.3.0
+grad-cam==1.5.0
+tqdm==4.66.4
+efficientnet==1.1.1
+
+If you're unsure which libraries your project actually uses, open your .py files and look at the import statements. For example:
+
+import tensorflow as tf
+import numpy as np
+import pandas as pd
+import cv2
+import matplotlib.pyplot as plt
+from sklearn.model_selection import train_test_split
